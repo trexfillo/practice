@@ -16,19 +16,35 @@ print("====== string =======")
 # METHODS: upper() lower() title() find() replace()
 
 
-course = "AI Python Fullstack"
+# course = "AI Python Fullstack"
 
-result3 = type(course)
-print(f"the type of course (1): {result3}")
-result3 = course.title()
-print(f"the result (2): {result3}")
+# result3 = type(course)
+# print(f"the type of course (1): {result3}")
+# result3 = course.title()
+# print(f"the result (2): {result3}")
 
-result3 = course.upper()
-print(f"the result (3): {result3}")
+# result3 = course.upper()
+# print(f"the result (3): {result3}")
 
-result3 = course.replace("Fullstack", "Masterclass")
-print(f"the result (3): {result3}")
+# result3 = course.replace("Fullstack", "Masterclass")
+# print(f"the result (3): {result3}")
 # print(course)
 
 print("====== boolean =======")
+# functions > type() input() bool() int() srt()
 
+# y = input("Give your value for y: ")
+# print("y:", y)
+
+# result = y.isnumeric()
+# print(f"the input value is numeric: {result}")
+
+# TRUTHY vs FALSY value
+# TRUTHY: True, 100, -100, "MIT"
+# FALSY: False, 0, "", None
+
+test_falsy = "" or False or None or 0
+print("The FALSY:", bool(test_falsy))
+
+test_truthy = "MIT"
+print("The FALSY:", bool(test_truthy))
